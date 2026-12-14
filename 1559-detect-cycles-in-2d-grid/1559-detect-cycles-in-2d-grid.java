@@ -1,38 +1,32 @@
 class Solution {
-    int[] dr = {0 , -1, 0 , 1};
-    int[] dc = {-1 , 0 , 1 , 0};
-    boolean dfs(int r , int c,  int i , int j , boolean[][] vis , char[][] grid, char strt , int n , int m){
-        vis[r][c] = true;
-        boolean cycle = false;
-        for(int ii=0;ii < 4 ; ii++){
-            int x = r+dr[ii];
-            int y = c+dc[ii];
-            if(x >= 0 && y >= 0 && x < n && y < m ){
-                if(!(x==i && y==j)){
-                if(grid[x][y] == strt){
-                    if(vis[x][y]){
-                        return true;
-                    }
-                    else{
-                        cycle  = cycle | dfs(x , y , r, c, vis , grid , strt , n , m);
-                    }
-                }
-                }
-            }
-        }
-        return cycle;
+    int m,n;
+    boolean vis[][];
+   int[][] dir = {{1,0}, {0,1}, {-1, 0} , {0,-1}};
+    boolean dfs(char[][] grid, int i, int j , int pr , int pc){
+         vis[i][j] = true;
+         for(int[] d: dir){
+            int r = i+d[0];
+            int c = j+d[1];
+            if(r<0 || r >= m || c >= n || c < 0 || grid[r][c] != grid[i][j]) continue;
+            if(r==pr && c==pc) continue;
+            if(vis[r][c]) return true;
+            if(dfs(grid, r,c,i,j)) return true;
+         }
+         return false;
     }
     public boolean containsCycle(char[][] grid) {
-        int n  = grid.length;
-        int m = grid[0].length;
-        boolean cycle = false;
-        boolean[][] vis = new boolean[n][m];
-        for(int i=0; i < n ;i++){
-            for(int j=0; j< m; j++){
-                if(!vis[i][j])
-                cycle = cycle | dfs(i , j , -1, -1 , vis , grid , grid[i][j] , n , m);
+         m = grid.length;
+         n = grid[0].length;
+        //boolean cycle = false;
+        vis = new boolean[m][n];
+        for(int i=0; i < m ;i++){
+            for(int j=0; j< n; j++){
+                if(!vis[i][j]){
+                    if(dfs(grid, i , j ,-1, -1)) return true;
+                }
+                  
             }
         }
-        return cycle;
+        return false;
     }
 }
