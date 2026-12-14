@@ -38,6 +38,7 @@ Solutions for LeetCode DSA problems in java with basic approaches and optimal lo
 | [0164-maximum-gap](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -202,6 +203,7 @@ Solutions for LeetCode DSA problems in java with basic approaches and optimal lo
 | [0048-rotate-image](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1036-rotting-oranges](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/1036-rotting-oranges) |
 | [1663-detect-cycles-in-2d-grid](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/1663-detect-cycles-in-2d-grid) |
@@ -394,6 +396,7 @@ Solutions for LeetCode DSA problems in java with basic approaches and optimal lo
 | [0079-word-search](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1663-detect-cycles-in-2d-grid](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/1663-detect-cycles-in-2d-grid) |
 ## Queue
@@ -427,6 +430,7 @@ Solutions for LeetCode DSA problems in java with basic approaches and optimal lo
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0322-coin-change) |
 | [1036-rotting-oranges](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/1036-rotting-oranges) |
 | [1663-detect-cycles-in-2d-grid](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/1663-detect-cycles-in-2d-grid) |
@@ -451,4 +455,8 @@ Solutions for LeetCode DSA problems in java with basic approaches and optimal lo
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0002-add-two-numbers) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/saisimhareddynarala/MySolutions.leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
